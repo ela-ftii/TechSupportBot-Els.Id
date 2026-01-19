@@ -1,0 +1,27 @@
+{
+  "nama_layanan": "ELS Total Care",
+  "keunggulan": [
+    {
+      "judul": "Bebas Ganti Notebook",
+      "ketentuan": "Berlaku 3 hari sejak pembelian, biaya administrasi Rp50.000"
+    },
+    {
+      "judul": "Penggantian Baru",
+      "ketentuan": "Berlaku 14 hari jika terjadi kerusakan awal sesuai garansi"
+    },
+    {
+      "judul": "Gratis Layanan Software",
+      "ketentuan": "Reinstall / update Windows & Office (max 2x dalam 14 hari)"
+    },
+    {
+      "judul": "Jaminan Tukar Tambah / Jual Kembali",
+      "ketentuan": "Berlaku 365–730 hari sesuai jenis garansi"
+    }
+  ],
+  "waktu_proses_klaim": "2 hari",
+  "syarat_pembelian": [
+    "Dibeli bersamaan dengan notebook",
+    "Mengisi formulir pendaftaran",
+    "Layanan melekat pada notebook terdaftar"
+  ]
+}

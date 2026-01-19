@@ -1,0 +1,73 @@
+{
+  "jam_operasional_umum": "Senin – Minggu: 08:30 – 21:30",
+  "cabang": [
+    {
+      "nama": "ELS Computer Yogyakarta (Pusat)",
+      "alamat": "Jl. C. Simanjuntak No.38, Terban, Gondokusuman, Kota Yogyakarta 55223",
+      "maps": "https://maps.google.com/maps/dir//ELS+Computer+Yogyakarta+Jl.+C.+Simanjuntak+No.38",
+      "kontak": {
+        "telp": "0274-566-569",
+        "wa": "0812-2987-2527",
+        "email": "sales@els.co.id"
+      }
+    },
+    {
+      "nama": "ELS Computer Semarang",
+      "alamat": "Jl. MH Thamrin No.45, Miroto, Semarang Tengah, Jawa Tengah 50134",
+      "maps": "https://maps.google.com/maps/dir//ELS+Computer+Semarang",
+      "kontak": {
+        "telp": "024-3500-500",
+        "wa": "0899-033-5000",
+        "email": "semarang@els.co.id"
+      }
+    },
+    {
+      "nama": "ELS Computer Purwokerto",
+      "alamat": "Jl. Kapten Pierre Tendean No.11, Kauman Lama, Purwokerto Timur, Banyumas 53114",
+      "maps": "https://maps.google.com/maps/dir//ELS+Computer+Purwokerto",
+      "kontak": {
+        "telp": "0281-637-975",
+        "wa": "08989-203040",
+        "email": "purwokerto@els.co.id"
+      }
+    },
+    {
+      "nama": "ELS Computer Solo",
+      "alamat": "Jl. Honggowongso No.12, Kratonan, Serengan, Surakarta 57153",
+      "maps": "https://maps.google.com/maps/dir//EL'S+Computer+Solo",
+      "kontak": {
+        "telp": "0271-666-449",
+        "wa": "0895-333-666-449",
+        "email": "solo@els.co.id"
+      }
+    },
+    {
+      "nama": "ELS Computer Tegal",
+      "alamat": "Jl. AR. Hakim No.128, Randugunting, Tegal Selatan, Kota Tegal 52121",
+      "maps": "https://maps.app.goo.gl/WUnxdfHcvdhkvBPJ9",
+      "kontak": {
+        "wa": "08971304050",
+        "email": "tegal@els.id"
+      }
+    },
+    {
+      "nama": "ELS Laptop Babarsari",
+      "alamat": "Jl. Babarsari No.122, Kledokan, Sleman, DI Yogyakarta 55281",
+      "maps": "https://maps.app.goo.gl/wsiAj8B5vsWXGEjR7",
+      "kontak": {
+        "wa": "0895601991444",
+        "email": "babarsari@els.id"
+      }
+    },
+    {
+      "nama": "ELS Madiun",
+      "alamat": "Ruko Sutomo, Jl. Dr. Sutomo No.76, Kartoharjo, Kota Madiun 63117",
+      "maps": "https://maps.app.goo.gl/z6pXRBL9U8Zwry2V8",
+      "kontak": {
+        "cs_service": "089501071777",
+        "cs_online": "0895707771777",
+        "email": "madiun@els.id"
+      }
+    }
+  ]
+}

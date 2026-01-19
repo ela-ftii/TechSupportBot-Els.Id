@@ -1,0 +1,19 @@
+{
+  "ketentuan_umum": [
+    "Barang tidak dapat dikembalikan kecuali layanan ELS Total Care",
+    "Software dan data tidak termasuk garansi",
+    "Garansi tidak berlaku untuk produk pelengkap"
+  ],
+  "garansi_tidak_berlaku_jika": [
+    "Segel rusak atau hilang",
+    "Kesalahan pemakaian atau pemasangan",
+    "Barang terbakar atau hangus",
+    "Barang pecah, sompel, korosi, jalur putus"
+  ],
+  "ketentuan_lain": [
+    "Garansi mengikuti kartu garansi masing-masing produk",
+    "Produk discontinued hanya bisa upgrade",
+    "Dead pixel 1–5 masih dianggap normal"
+  ],
+  "jam_layanan_klaim": "Senin – Minggu 08:30 – 21:00"
+}
